@@ -2,13 +2,21 @@
 
 A local rental-discovery pipeline that identifies and ranks likely owner-managed, human-written Craigslist listings.
 
+## Public dashboard demo
+
+[Explore the interactive dashboard](https://shotsubakiyama.github.io/craigslist-owner-listing-finder/) (available once GitHub Pages is enabled).
+
+The public demonstration is a static December 7, 2026 snapshot of 114 ranked listings and four rental-market indicators. It retains the original scores, interactive date filters, generalized listing labels and selected scoring reasons. Original ads, full descriptions, direct listing links and personal contact information are omitted. It is not a live rental service, and scores do not verify ownership or market value.
+
+The demonstration is stored in [`docs/index.html`](docs/index.html); the original local pipeline is unchanged.
+
 ## Design principles
 
 This project is intentionally built around a few simple principles:
 
 - **Explainable by default** — ranking decisions should be traceable to visible signals rather than hidden scores.
 - **Local-first and reviewable** — storage and reports stay on the user's machine so results can be inspected directly.
-- **Privacy-conscious** — live scraped listings, contact details, addresses, and generated reports are excluded from Git.
+- **Privacy-conscious** — raw scraped listings, contact details, addresses, and private generated reports are excluded from Git.
 - **Practical over overengineered** — the current rule-based model is designed to be useful and easy to refine before adding more complex machine-learning approaches.
 
 ## The Problem
@@ -232,7 +240,7 @@ These files are excluded from Git because they may contain live listing data, ad
 
 ## Data Privacy
 
-The repository does not include live databases, scraped listing content, generated reports, or personal contact information.
+The repository does not include live databases, full scraped listing descriptions, private generated reports, or personal contact information. The public demo is a separate minimized historical snapshot.
 
 The `data` directory is preserved with a `.gitkeep` file, while its generated contents remain excluded through `.gitignore`.
 
