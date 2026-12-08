@@ -6,7 +6,7 @@ A local rental-discovery pipeline that identifies and ranks likely owner-managed
 
 [Explore the interactive dashboard](https://shotsubakiyama.github.io/craigslist-owner-listing-finder/) (available once GitHub Pages is enabled).
 
-The public demonstration is a static December 7, 2026 snapshot of 114 ranked listings and four rental-market indicators. It retains the original scores, interactive date filters, generalized listing labels and selected scoring reasons. Original ads, full descriptions, direct listing links and personal contact information are omitted. It is not a live rental service, and scores do not verify ownership or market value.
+The public demonstration is a static December 7, 2026 snapshot of 114 ranked listings and four rental-market indicators. It retains the original scores, interactive date filters, generalized listing labels and selected scoring reasons. Original Craigslist ad links are provided for reference and may expire; full descriptions and personal contact information are omitted. It is not a live rental service, and scores do not verify ownership or market value.
 
 The demonstration is stored in [`docs/index.html`](docs/index.html); the original local pipeline is unchanged.
 
